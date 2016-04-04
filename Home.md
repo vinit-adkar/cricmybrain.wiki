@@ -1,10 +1,10 @@
 Welcome to the cricmybrain wiki!
 
-For this app, we will be using the following modules for server-side backend
+App will be build using following libraires
 
-**1. Node.js** (backend enpoint)
+**1. Node.js** (Application server)
 
-**2. Express** (webserver , framework for building webapps using node.js)
+**2. Express** (Node.js Web Framework)
 
 **3. MongoDB** (NoSQL database)
 
