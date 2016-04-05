@@ -1,10 +1,12 @@
-Welcome to the cricmybrain wiki!
+Welcome to the CricMyBrain wiki!
 
-App will be build using following libraires
+The application stack consists of the following core technologies
 
-**1. Node.js** (Application server)
+**Back-end**
 
-**2. Express** (Node.js Web Framework)
+*1. Node.js* (Application server)
+
+*2. Express* (Node.js Web Framework)
 
 **3. MongoDB** (NoSQL database)
      **Mongoose** (MongoDB object modeling for Node.js)
