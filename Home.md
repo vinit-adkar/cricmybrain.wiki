@@ -13,7 +13,7 @@ App will be build using following libraires
 **4. Backbone.js** (Light framework based on MVP)
 
 
-Eventually we might move to **MEAN** stack replacing Backbone with Angular 
+Eventually we might move to **MEAN** stack replacing Backbone with **Angular**
 
 
 
