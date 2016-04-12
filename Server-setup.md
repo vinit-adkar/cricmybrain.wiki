@@ -21,7 +21,7 @@
 
    * npm install
    * npm install -g nodemon
-   * npm start (or) nodemon bin/www
+   * npm start (or) nodemon bin/www ( **Note** : Do not use node server.js, port is defined in www file)
 
    Once server starts should be able to point to localhost in browser and see login page.
 
