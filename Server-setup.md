@@ -19,9 +19,9 @@
 
 4. Run server from repo
 
-   npm install
-   npm install -g nodemon
-   npm start (or) nodemon bin/www
+   * npm install
+   * npm install -g nodemon
+   * npm start (or) nodemon bin/www
 
    Once server starts should be able to point to localhost in browser and see login page.
 
@@ -31,19 +31,19 @@ This wiki gives command line instructions, you can use [RoboMongo](https://robom
 
 In command prompt/terminal run mongo command. This should start a mongoshell
 
-   show dbs
-   use cricmybraindb
+   * show dbs
+   * use cricmybraindb
 
 Now use the matchesipl2016_LocalServerTimezone.json , copy file data and insert in db using
 
-db.matches.insert($CopiedJSONString)
+* db.matches.insert($CopiedJSONString)
 
 **Adding Admin User**
 
 Signup a user and give admin privileges to the user by the following command in mongo shell
 Lets say user created is admin@gmail.com
 
-db.users.update({"local.email":"admin@gmail.com"},{$set:{"local.admin":"true"}})
+* db.users.update({"local.email":"admin@gmail.com"},{$set:{"local.admin":"true"}})
 
 **Copy Remote Server DB to Local DB**
 
