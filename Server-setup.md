@@ -27,6 +27,8 @@
 
 **Adding Matches to Database**
 
+This wiki gives command line instructions, you can use RoboMongo if more accustomed with a GUI
+
 In command prompt/terminal run mongo command. This should start a mongoshell
 
    show dbs
