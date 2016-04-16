@@ -13,7 +13,7 @@
 4. Start mongod in a terminal/command-prompt
    (or)
    Start mongod in daemon mode using mongod --fork --logpath logpath/logfileName.log
-   By default mongod starts on port 27027
+   By default mongod starts on port 27017
 
    List of mongod command line options - https://docs.mongodb.org/manual/reference/program/mongod/
 
